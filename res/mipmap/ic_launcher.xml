@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icon for phones older than Android 8 (no gradients there) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFEC5530"
+        android:pathData="M54,0a54,54 0,1 1,0 108a54,54 0,1 1,0 -108z" />
+    <path android:fillColor="#FFFFF4EA"
+        android:pathData="M24,60a24,24 0 1,0 48,0a24,24 0 1,0 -48,0z" />
+    <path android:strokeColor="#FFF0C9A6" android:strokeWidth="1.6"
+        android:pathData="M31,60a17,17 0 1,0 34,0a17,17 0 1,0 -34,0z" />
+    <path android:fillColor="#FFD8402E"
+        android:pathData="M41,60a7,7 0 1,0 14,0a7,7 0 1,0 -14,0z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M45,60a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M55.8,31 A30,30 0 0,1 77,52.2" />
+    <path android:strokeColor="#B3FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M57.8,22.6 A38,38 0 0,1 85.4,50.2" />
+</vector>

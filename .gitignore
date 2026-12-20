@@ -1,0 +1,8 @@
+# Build output
+build/
+*.apk
+*.idsig
+
+# Signing key: keep a private backup, never commit it
+*.keystore
+*.jks
